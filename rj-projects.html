@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RJ Projects Pvt Ltd - Project Details | Sakshi Chauhan</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .project-detail-page {
+            padding-top: 100px;
+            min-height: 100vh;
+            background-color: var(--white);
+        }
+
+        .project-header {
+            background: linear-gradient(135deg, var(--primary-purple) 0%, var(--purple-accent) 100%);
+            color: var(--white);
+            padding: 4rem 0;
+            margin-bottom: 3rem;
+        }
+
+        .project-header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--white);
+            text-decoration: none;
+            margin-bottom: 2rem;
+            font-weight: 500;
+            transition: opacity 0.3s ease;
+        }
+
+        .back-link:hover { opacity: 0.8; }
+
+        .project-title {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .project-subtitle {
+            font-size: 1.3rem;
+            opacity: 0.95;
+            margin-bottom: 2rem;
+        }
+
+        .project-header-links {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .header-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 12px 24px;
+            background-color: rgba(255, 255, 255, 0.2);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .header-link:hover {
+            background-color: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+        }
+
+        .project-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px 4rem;
+        }
+
+        .content-section { margin-bottom: 4rem; }
+
+        .section-heading {
+            font-size: 2rem;
+            color: var(--text-dark);
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 3px solid var(--primary-purple);
+        }
+
+        .project-description {
+            background-color: var(--white-soft);
+            padding: 2rem;
+            border-radius: 15px;
+            margin-bottom: 3rem;
+            line-height: 1.8;
+        }
+
+        .project-description h3 {
+            color: var(--primary-purple);
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .project-description p {
+            color: var(--text-light);
+            margin-bottom: 1rem;
+        }
+
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .tech-item {
+            padding: 8px 16px;
+            background-color: var(--purple-light);
+            color: var(--primary-purple);
+            border-radius: 20px;
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+
+        .features-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .feature-item {
+            background-color: var(--white);
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px var(--shadow);
+            border-left: 4px solid var(--primary-purple);
+        }
+
+        .feature-item h4 {
+            color: var(--primary-purple);
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-item p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .preview-image {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px var(--shadow);
+            margin-top: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            .project-title { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="index.html">Portfolio</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="project-detail-page">
+        <div class="project-header">
+            <div class="project-header-content">
+                <a href="index.html#projects" class="back-link">
+                    <i class="fas fa-arrow-left"></i> Back to Projects
+                </a>
+                <h1 class="project-title">RJ Projects Pvt Ltd</h1>
+                <p class="project-subtitle">Engineering Excellence & Turnkey EPC Solutions</p>
+                <div class="project-header-links">
+                    <a href="https://www.rjprojects.co.in/" target="_blank" class="header-link">
+                        <i class="fas fa-external-link-alt"></i> Live Website
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-content">
+            <div class="content-section">
+                <div class="project-description">
+                    <h3>About This Project</h3>
+                    <p>
+                        RJ Projects Pvt Ltd is a premier turnkey contracting firm specializing in comprehensive Engineering, Procurement, and Construction (EPC) solutions across India. The company delivers large-scale infrastructure projects, including plumbing, firefighting systems, electrical installations, and water treatment for hospitals, IT parks, and residential complexes.
+                    </p>
+                    <p>
+                        The website serves as a digital showcase for the company's vast portfolio of landmark developments, such as AIIMS Raipur and the MCD Civic Centre. It highlights their technical precision, robust project management, and adherence to international quality standards.
+                    </p>
+                    
+                    <h3 style="margin-top: 2rem;">Key Expertise</h3>
+                    <div class="tech-stack">
+                        <span class="tech-item">Turnkey EPC Solutions</span>
+                        <span class="tech-item">Plumbing & HVAC</span>
+                        <span class="tech-item">Fire Fighting Systems</span>
+                        <span class="tech-item">Water Treatment</span>
+                        <span class="tech-item">Project Management</span>
+                        <span class="tech-item">Tailwind CSS</span>
+                    </div>
+
+                    <h3 style="margin-top: 2rem;">Service Highlights</h3>
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <h4><i class="fas fa-tools"></i> End-to-End Execution</h4>
+                            <p>Full-scale management from engineering design to final construction and commissioning.</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4><i class="fas fa-building"></i> Diverse Sectors</h4>
+                            <p>Expertise across healthcare, commercial, industrial, and transportation sectors (airports, railways).</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4><i class="fas fa-award"></i> Quality Standards</h4>
+                            <p>ISO 9001:2015 Certified company ensuring rigorous quality management across all processes.</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4><i class="fas fa-map-marked-alt"></i> National Projects</h4>
+                            <p>Successfully executed landmark infrastructure projects across multiple states in India.</p>
+                        </div>
+                    </div>
+
+                    <img src="images/rj_projects.png" alt="RJ Projects Website Preview" class="preview-image">
+                </div>
+            </div>
+
+            <div class="content-section" style="text-align: center;">
+                <h2 class="section-heading">Project Links</h2>
+                <div class="project-header-links" style="justify-content: center;">
+                    <a href="https://www.rjprojects.co.in/" target="_blank" class="header-link" style="background-color: var(--primary-purple);">
+                        <i class="fas fa-external-link-alt"></i> Visit Live Website
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Sakshi Chauhan. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

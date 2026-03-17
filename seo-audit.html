@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comprehensive SEO Audit Report | Sakshi Chauhan</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .project-detail-page {
+            padding-top: 100px;
+            min-height: 100vh;
+            background-color: var(--white);
+        }
+
+        .project-header {
+            background: linear-gradient(135deg, var(--primary-purple) 0%, var(--purple-accent) 100%);
+            color: var(--white);
+            padding: 4rem 0;
+            margin-bottom: 3rem;
+        }
+
+        .project-header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--white);
+            text-decoration: none;
+            margin-bottom: 2rem;
+            font-weight: 500;
+            transition: opacity 0.3s ease;
+        }
+
+        .back-link:hover {
+            opacity: 0.8;
+        }
+
+        .project-title {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .project-subtitle {
+            font-size: 1.3rem;
+            opacity: 0.95;
+            margin-bottom: 2rem;
+        }
+
+        .project-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px 4rem;
+        }
+
+        .content-section {
+            margin-bottom: 4rem;
+        }
+
+        .section-heading {
+            font-size: 2rem;
+            color: var(--text-dark);
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 3px solid var(--primary-purple);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .report-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .report-card {
+            background-color: var(--white-soft);
+            padding: 2rem;
+            border-radius: 15px;
+            border-left: 5px solid var(--primary-purple);
+            box-shadow: 0 5px 15px var(--shadow);
+        }
+
+        .report-card h3 {
+            color: var(--primary-purple);
+            margin-bottom: 1.5rem;
+            font-size: 1.4rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .report-card ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .report-card ul li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        .report-card ul li::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: var(--primary-purple);
+            font-weight: bold;
+        }
+
+        .metrics-container {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+
+        .metric-badge {
+            flex: 1;
+            min-width: 200px;
+            padding: 1.5rem;
+            background: var(--purple-light);
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid rgba(139, 92, 246, 0.2);
+        }
+
+        .metric-badge h4 {
+            color: var(--primary-purple-dark);
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .metric-badge p {
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .recommendation-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .rec-item {
+            background-color: var(--white);
+            padding: 1.5rem;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            transition: all 0.3s ease;
+        }
+
+        .rec-item:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-purple);
+            box-shadow: 0 5px 15px var(--shadow);
+        }
+
+        .rec-item h4 {
+            color: var(--text-dark);
+            margin-bottom: 0.75rem;
+            font-weight: 600;
+        }
+
+        .rec-item p {
+            color: var(--text-light);
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        @media (max-width: 768px) {
+            .project-title { font-size: 2.2rem; }
+            .report-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="index.html">Portfolio</a>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html#home" class="nav-link">Home</a></li>
+                    <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="project-detail-page">
+        <div class="project-header">
+            <div class="project-header-content">
+                <a href="index.html#projects" class="back-link">
+                    <i class="fas fa-arrow-left"></i> Back to Projects
+                </a>
+                <h1 class="project-title">Comprehensive SEO Audit & Strategy</h1>
+                <p class="project-subtitle">Evaluation of technical health, on-page performance, mobile usability, and organic growth trajectory.</p>
+            </div>
+        </div>
+
+        <div class="project-content">
+            <!-- 1. Introduction -->
+            <div class="content-section">
+                <div class="report-card" style="border-left: none; width: 100%;">
+                    <h3><i class="fas fa-info-circle"></i> Project Introduction</h3>
+                    <p style="color: var(--text-light); line-height: 1.8;">
+                        This comprehensive audit evaluates the SEO performance of the website, focusing on technical health, on-page SEO, 
+                        performance, mobile usability, and backlink profile to identify key improvement areas. The goal was to provide a 
+                        data-driven roadmap to enhance search visibility and user experience.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 2. Performance Analysis -->
+            <div class="content-section">
+                <h2 class="section-heading"><i class="fas fa-tachometer-alt"></i> Performance Analysis</h2>
+                <div class="report-grid">
+                    <div class="report-card">
+                        <h3><i class="fas fa-mobile-alt"></i> Mobile Performance</h3>
+                        <ul>
+                            <li>Website does not perform optimally on mobile devices.</li>
+                            <li>Page loading feels slightly slow.</li>
+                            <li>Some elements shift during loading (Layout Stability).</li>
+                            <li>Overall experience lacks smoothness.</li>
+                        </ul>
+                    </div>
+                    <div class="report-card">
+                        <h3><i class="fas fa-desktop"></i> Desktop Performance</h3>
+                        <ul>
+                            <li>Relatively strong desktop experience.</li>
+                            <li>Faster loading speeds compared to mobile.</li>
+                            <li>Stable layout with minimal shifts.</li>
+                            <li>Smooth user interactions.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Key Issues -->
+            <div class="content-section">
+                <h2 class="section-heading"><i class="fas fa-exclamation-triangle"></i> Critical Performance Issues</h2>
+                <div class="metrics-container">
+                    <div class="metric-badge">
+                        <h4>Heavy Page Load</h4>
+                        <p>Resource-heavy architecture affecting initial byte time.</p>
+                    </div>
+                    <div class="metric-badge">
+                        <h4>Unoptimized Media</h4>
+                        <p>High-quality images lacking compression and next-gen formats.</p>
+                    </div>
+                    <div class="metric-badge">
+                        <h4>Excessive Scripts</h4>
+                        <p>Heavy reliance on JavaScript delaying main thread execution.</p>
+                    </div>
+                </div>
+                <div class="report-card" style="width: 100%;">
+                    <h3>Detailed Breakdown</h3>
+                    <ul>
+                        <li><strong>Delayed Content Visibility:</strong> Noticeable delay before the page fully renders.</li>
+                        <li><strong>Image Optimization:</strong> Larger image sizes increase page load time without improving user value.</li>
+                        <li><strong>Mobile UX:</strong> Buttons placed too closely leading to misclicks and poor usability on smaller screens.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 4. On-Page & Usability -->
+            <div class="content-section">
+                <h2 class="section-heading"><i class="fas fa-search-plus"></i> On-Page & Usability Analysis</h2>
+                <div class="report-grid">
+                    <div class="report-card">
+                        <h3>Content & Meta Issues</h3>
+                        <ul>
+                            <li>Several pages contain thin or limited content.</li>
+                            <li>Many pages lack unique meta descriptions.</li>
+                            <li>Identical descriptions shared across multiple URLs.</li>
+                            <li>Excessively long titles detected on approximately 30 pages.</li>
+                        </ul>
+                    </div>
+                    <div class="report-card">
+                        <h3>Technical Strengths</h3>
+                        <ul>
+                            <li>Canonical tags implemented correctly across the site.</li>
+                            <li>Robots meta configured properly for indexing control.</li>
+                            <li>Sitemap and robots.txt files present and healthy.</li>
+                            <li>Open Graph tags correctly configured for social sharing.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Recommendations -->
+            <div class="content-section">
+                <h2 class="section-heading"><i class="fas fa-chart-line"></i> Recommendations & Action Plan</h2>
+                <div class="recommendation-list">
+                    <div class="rec-item">
+                        <h4><i class="fas fa-bolt"></i> Performance Optimization</h4>
+                        <p>Compress images, utilize next-gen formats (WebP), reduce JS execution, and minimize CSS delivery.</p>
+                    </div>
+                    <div class="rec-item">
+                        <h4><i class="fas fa-edit"></i> Content Strategy</h4>
+                        <p>Add unique meta descriptions, shorten long titles, and expand thin content pages with high-value information.</p>
+                    </div>
+                    <div class="rec-item">
+                        <h4><i class="fas fa-mobile"></i> Mobile UX Fixes</h4>
+                        <p>Improve button sizing/spacing, fix layout overflow issues, and enhance readability for mobile users.</p>
+                    </div>
+                    <div class="rec-item">
+                        <h4><i class="fas fa-code"></i> Technical SEO</h4>
+                        <p>Improve heading hierarchy (H1-H6) and ensure proper viewport setup for responsive scaling.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. Tools -->
+            <div class="content-section">
+                <h2 class="section-heading"><i class="fas fa-tools"></i> Audit Methodology</h2>
+                <p style="margin-bottom: 2rem; color: var(--text-light);">This analysis was manually interpreted with references to industry-standard diagnostic tools:</p>
+                <div class="tech-stack">
+                    <span class="tech-item">Google PageSpeed Insights</span>
+                    <span class="tech-item">Google Search Console</span>
+                    <span class="tech-item">Ahrefs</span>
+                    <span class="tech-item">SEMrush</span>
+                    <span class="tech-item">Screaming Frog SEO Spider</span>
+                    <span class="tech-item">Google Analytics</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Sakshi Chauhan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
